@@ -6,6 +6,10 @@
 
 **Azure DevOps to GitHub migration tool** — Migrate repositories with full metadata preservation including Pipelines, Work Items, Service Connections, and user attribution.
 
+## Planning a pilot?
+
+Run `discover` first. Choose one typical repository and one with a complex pipeline, then compare the results before scheduling the next batch. Use [Shyftport’s free Azure DevOps to GitHub assessment](https://shyftport.dev/en/azure-devops-to-github-migration?utm_source=github&utm_medium=readme&utm_campaign=ado2gh) to scope the pilot.
+
 ## Features
 
 - **Terraform-inspired workflow**: `discover` -> `plan` -> `migrate` -> `validate`
