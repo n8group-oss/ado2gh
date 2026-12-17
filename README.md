@@ -10,6 +10,14 @@
 
 Run `discover` first. Choose one typical repository and one with a complex pipeline, then compare the results before scheduling the next batch. Use [Shyftport’s free Azure DevOps to GitHub assessment](https://shyftport.dev/en/azure-devops-to-github-migration?utm_source=github&utm_medium=readme&utm_campaign=ado2gh) to scope the pilot.
 
+For a quick count of large repositories in an Azure DevOps Services project, use the separate Shyftport readiness CLI with a Code Read token in `AZURE_DEVOPS_PAT`.
+
+```sh
+shyftport-readiness azure-devops "example/Project One" --output azure.md
+```
+
+[Install the Python CLI](https://github.com/n8group-oss/shyftport-migration-readiness#run-locally) · [Run the free GitHub Action](https://github.com/marketplace/actions/shyftport-gitlab-migration-readiness)
+
 ## Features
 
 - **Terraform-inspired workflow**: `discover` -> `plan` -> `migrate` -> `validate`
